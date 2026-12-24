@@ -52,8 +52,8 @@ Verified every administrative change—including group privilege grants, user pr
 
 Configured a custom application sign-in policy (**`ENFORCE MFA FOR DASHBOARD ACCESS`**) requiring **phishing-resistant 2-factor authentication** (`Allowed with any 2 factor types`) before users can access the Okta Dashboard.
 
-![Okta MFA Authentication Policy](<img width="3024" height="1608" alt="image" src="https://github.com/user-attachments/assets/f6c7ea79-3381-41f1-a5e0-9cfd7aeb1180" />
-)
+![Okta MFA Authentication Policy] <img width="3024" height="1608" alt="image" src="https://github.com/user-attachments/assets/f6c7ea79-3381-41f1-a5e0-9cfd7aeb1180" />
+
 
 ---
 
@@ -62,8 +62,8 @@ Configured a custom application sign-in policy (**`ENFORCE MFA FOR DASHBOARD ACC
 * **Bot & Brute-Force Mitigation:** Configured **reCAPTCHA v2** integration on user sign-up workflows to block automated bot enrollment, alongside **User Enumeration Prevention** and **possession-factor-first** authentication to defend against password-spray attacks.
 * **Real-Time Security Alerting:** Enabled automated end-user notification emails for **new sign-ons**, **password changes**, **authenticator enrollments**, and **authenticator resets** so users can immediately report unauthorized account activity.
 
-![Okta reCAPTCHA Bot Protection](<img width="3024" height="1608" alt="image" src="https://github.com/user-attachments/assets/39547a50-0c8c-46f7-b072-15f658b7817c" />
-)
+![Okta reCAPTCHA Bot Protection]<img width="3024" height="1608" alt="image" src="https://github.com/user-attachments/assets/39547a50-0c8c-46f7-b072-15f658b7817c" />
+
 
 ---
 
