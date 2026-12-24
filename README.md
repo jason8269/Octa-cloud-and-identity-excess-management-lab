@@ -12,7 +12,7 @@ Built and hardened a simulated enterprise Cloud Identity Provider (IdP) environm
 
 Provisioned and managed user identities inside **Directory → People**, enforcing initial credential security by placing incoming user **Maria Garcia** into a mandatory password-reset state (`Password expired / one-time password mode`) upon account creation while maintaining active accounts for **Bob Johnson** and **Chris Brown**.
 
-![Okta Directory Users](screenshots/2.png)
+![Okta Directory Users]
 <img width="1645" height="2193" alt="image" src="https://github.com/user-attachments/assets/5753271e-0ac6-4f4b-be1d-a7ffef82cc84" />
 
 
@@ -52,7 +52,8 @@ Verified every administrative change—including group privilege grants, user pr
 
 Configured a custom application sign-in policy (**`ENFORCE MFA FOR DASHBOARD ACCESS`**) requiring **phishing-resistant 2-factor authentication** (`Allowed with any 2 factor types`) before users can access the Okta Dashboard.
 
-![Okta MFA Authentication Policy](screenshots/6.png)
+![Okta MFA Authentication Policy](<img width="3024" height="1608" alt="image" src="https://github.com/user-attachments/assets/f6c7ea79-3381-41f1-a5e0-9cfd7aeb1180" />
+)
 
 ---
 
